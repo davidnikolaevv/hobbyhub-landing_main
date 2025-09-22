@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HobbyHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 12px 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+  backdrop-filter: blur(2px);
+}
+.header-container {
+  max-width: 1381px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-img {
+  width: 48px;
+  height: 48px;
+}
+.logo-text {
+  font-size: 24px;
+  font-weight: 400;
+  background: linear-gradient(90deg, #22d3ee 0%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+.main-nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  font-size: 15px;
+  color: var(--color-text-secondary);
+  transition: color 0.3s ease;
+}
+.main-nav a:hover {
+  color: var(--color-text-primary);
+}
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+  }
+  .header-container {
+    padding: 0 20px;
+  }
+}
+
+/* CSS for section section:hero */
+#hero {
+  background: linear-gradient(170deg, rgba(88, 28, 135, 0.2) 0%, #000000 86.48%);
+}
+.hero-bg-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+.hero-blur-1 {
+  position: absolute;
+  width: 404px;
+  height: 384px;
+  left: 25%;
+  top: 0;
+  background-color: rgba(6, 182, 212, 0.1);
+  border-radius: 9999px;
+  filter: blur(64px);
+}
+.hero-blur-2 {
+  position: absolute;
+  width: 404px;
+  height: 384px;
+  left: 55%;
+  bottom: 0;
+  background-color: rgba(168, 85, 247, 0.1);
+  border-radius: 9999px;
+  filter: blur(64px);
+}
+.hero-blur-3 {
+  position: absolute;
+  width: 421px;
+  height: 640px;
+  left: 60%;
+  top: 10%;
+  background: linear-gradient(104deg, #22d3ee 0%, #9333ea 164.92%);
+  border-radius: 24px;
+  filter: blur(64px);
+  opacity: 0.3;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-tag {
+  display: inline-block;
+  padding: 13px 29px;
+  background: linear-gradient(90deg, rgba(6, 182, 212, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  border-radius: 9999px;
+  backdrop-filter: blur(1px);
+  color: #67e8f9;
+  font-size: 13px;
+  line-height: 20px;
+  margin-bottom: 24px;
+}
+.hero-title {
+  font-size: 72px;
+  line-height: 1;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 38px;
+}
+.hero-subtitle {
+  font-size: 18.75px;
+  line-height: 1.5;
+  max-width: 500px;
+  margin-bottom: 60px;
+}
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.store-button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: linear-gradient(90deg, #ffffff 0%, #f3f4f6 100%);
+  border-radius: 16px;
+  color: #000;
+}
+.store-button img {
+  width: 37.5px;
+  height: 36px;
+}
+.store-button-label {
+  display: block;
+  font-size: 14px;
+  line-height: 20px;
+  opacity: 0.7;
+}
+.store-button-name {
+  display: block;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+}
+.hero-image-wrapper {
+  flex: 1;
+  max-width: 331px;
+}
+.hero-image {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 1024px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .hero-image-wrapper {
+    margin-top: 40px;
+  }
+}
+
+/* CSS for section section:features1 */
+#features1 {
+  background: linear-gradient(90deg, rgba(88, 28, 135, 0.1) 0%, rgba(22, 78, 99, 0.1) 100%);
+}
+.features1-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(172deg, rgba(22, 78, 99, 0.1) 0%, rgba(88, 28, 135, 0.1) 178.09%);
+  z-index: -1;
+}
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 100px;
+}
+.feature-row:last-child {
+  margin-bottom: 0;
+}
+.feature-row.reverse {
+  flex-direction: row-reverse;
+}
+.feature-card-1, .feature-card-2 {
+  flex: 1.2;
+  max-width: 700px;
+}
+.feature-card-1 {
+  background: linear-gradient(126deg, rgba(17, 24, 39, 0.8) 0%, rgba(0, 0, 0, 0.8) 143.09%);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+.feature-card-2 {
+  background: linear-gradient(131deg, rgba(17, 24, 39, 0.8) 0%, rgba(0, 0, 0, 0.8) 141.74%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  position: relative;
+}
+.feature-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 34px;
+}
+.feature-icon-wrapper.red {
+  background: linear-gradient(90deg, #ef4444 0%, #db2777 100%);
+  box-shadow: 0px 10px 15px -3px rgba(239, 68, 68, 0.25);
+}
+.feature-icon-wrapper.blue {
+  background: linear-gradient(90deg, #06b6d4 0%, #9333ea 100%);
+  box-shadow: 0px 10px 15px -3px rgba(6, 182, 212, 0.25);
+}
+.feature-card-1 h2, .feature-card-2 h2 {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+}
+.feature-card-1 > p, .feature-card-2 > p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+.feature-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.feature-checklist .icon-list-item p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+.icon-wrapper {
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+}
+.icon-wrapper.red-outline {
+  background-color: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+}
+.icon-wrapper.blue-outline {
+  background: linear-gradient(90deg, rgba(6, 182, 212, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%);
+  border: 1px solid rgba(6, 182, 212, 0.5);
+}
+.feature-solution {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: linear-gradient(90deg, rgba(6, 182, 212, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  border-radius: 16px;
+  backdrop-filter: blur(1px);
+}
+.feature-solution span {
+  color: #67e8f9;
+  font-size: 18px;
+}
+.ai-power-label {
+  position: absolute;
+  top: 80px;
+  left: -100px;
+}
+.ai-power-label h4 {
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+}
+.ai-power-label p {
+  font-size: 14.75px;
+  color: #67e8f9;
+}
+.feature-image-1, .feature-image-2 {
+  flex: 1;
+}
+.feature-image-1 img, .feature-image-2 img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+@media (max-width: 1200px) {
+  .ai-power-label {
+    display: none;
+  }
+}
+@media (max-width: 992px) {
+  .feature-row, .feature-row.reverse {
+    flex-direction: column;
+  }
+  .feature-card-1, .feature-card-2 {
+    max-width: 100%;
+  }
+}
+
+/* CSS for section section:how-it-works */
+#how-it-works {
+  background-color: #000;
+}
+.how-it-works-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.how-it-works-header h2 {
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+}
+.how-it-works-header p {
+  font-size: 18.5px;
+  line-height: 1.5;
+  max-width: 565px;
+  margin: 0 auto;
+}
+.how-it-works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.step-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.step-card:nth-child(1) {
+  background: linear-gradient(151deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 147.15%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+}
+.step-card:nth-child(2) {
+  background: linear-gradient(147deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 144.5%);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+}
+.step-card:nth-child(3) {
+  background: linear-gradient(147deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 144.5%);
+  border: 1px solid rgba(236, 72, 153, 0.3);
+}
+.step-icon-wrapper {
+  width: 96px;
+  height: 96px;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.step-icon-wrapper.cyan {
+  background: linear-gradient(90deg, #06b6d4 0%, #0891b2 100%);
+  box-shadow: 0px 25px 50px -12px rgba(6, 182, 212, 0.25);
+}
+.step-icon-wrapper.purple {
+  background: linear-gradient(90deg, #a855f7 0%, #9333ea 100%);
+  box-shadow: 0px 25px 50px -12px rgba(168, 85, 247, 0.25);
+}
+.step-icon-wrapper.pink {
+  background: linear-gradient(90deg, #ec4899 0%, #db2777 100%);
+  box-shadow: 0px 25px 50px -12px rgba(236, 72, 153, 0.25);
+}
+.step-card h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+}
+.step-card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* CSS for section section:features2 */
+#features2 {
+  background: linear-gradient(90deg, rgba(88, 28, 135, 0.1) 0%, rgba(22, 78, 99, 0.1) 100%);
+}
+.feature-card-3 {
+  background: linear-gradient(131deg, rgba(17, 24, 39, 0.8) 0%, rgba(0, 0, 0, 0.8) 141.75%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  flex: 1;
+  max-width: 700px;
+}
+.feature-card-3 h2 {
+  margin-bottom: 40px;
+}
+.feature-card-3 .feature-checklist {
+  gap: 16px;
+}
+.feature-card-3 .icon-list-item p {
+  font-size: 20px;
+  font-weight: 300;
+}
+.feature-image-3 {
+  flex: 1.2;
+}
+.feature-image-3 img {
+  width: 100%;
+  height: auto;
+  border-radius: 150px;
+}
+.feature-card-4 {
+  margin-top: 100px;
+  background: linear-gradient(168deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 169.02%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  padding: 60px;
+  position: relative;
+}
+.feature-card-4-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.feature-card-4 h2 {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin-bottom: 24px;
+}
+.feature-card-4 > .feature-card-4-content > p {
+  font-size: 18.5px;
+  line-height: 1.5;
+  max-width: 880px;
+  margin-bottom: 40px;
+}
+.feature-card-4 .feature-checklist {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.feature-card-4 .icon-wrapper.large {
+  width: 48px;
+  height: 48px;
+}
+.feature-card-4 .icon-list-item p {
+  font-size: 18px;
+}
+@media (max-width: 992px) {
+  .feature-card-4 .feature-checklist {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* CSS for section section:testimonials */
+#testimonials {
+  background: linear-gradient(173deg, rgba(22, 78, 99, 0.1) 0%, rgba(88, 28, 135, 0.1) 178.34%);
+}
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.testimonial-card {
+  padding: 32px;
+}
+.testimonial-card:nth-child(1) {
+  background: linear-gradient(148deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 144.94%);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+}
+.testimonial-card:nth-child(2) {
+  background: linear-gradient(152deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 148.19%);
+  border: 1px solid rgba(168, 85, 247, 0.3);
+}
+.testimonial-card:nth-child(3) {
+  background: linear-gradient(152deg, rgba(17, 24, 39, 0.5) 0%, rgba(0, 0, 0, 0.5) 148.19%);
+  border: 1px solid rgba(236, 72, 153, 0.3);
+}
+.testimonial-card h4 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fffbfb;
+  margin-bottom: 5px;
+}
+.stars {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 14px;
+}
+.stars img {
+  width: 18px;
+  height: 18px;
+}
+.testimonial-card p {
+  font-size: 14px;
+  line-height: 2;
+}
+
+/* CSS for section section:cta */
+#cta {
+  background: linear-gradient(173deg, #581c87 0%, #000000 89.53%, #164e63 179.05%);
+}
+#cta .hero-title {
+  font-size: 60px;
+  line-height: 1.25;
+}
+.cta-blur-1 {
+  position: absolute;
+  width: 384px;
+  height: 384px;
+  left: 20%;
+  top: 20%;
+  background-color: rgba(6, 182, 212, 0.2);
+  border-radius: 9999px;
+  filter: blur(64px);
+}
+.cta-blur-2 {
+  position: absolute;
+  width: 384px;
+  height: 384px;
+  left: 55%;
+  top: 15%;
+  background-color: rgba(168, 85, 247, 0.2);
+  border-radius: 9999px;
+  filter: blur(64px);
+}
+.cta-blur-3 {
+  position: absolute;
+  width: 256px;
+  height: 256px;
+  left: 45%;
+  top: 30%;
+  background-color: rgba(236, 72, 153, 0.2);
+  border-radius: 9999px;
+  filter: blur(40px);
+}
+.cta-blur-4 {
+  position: absolute;
+  width: 421px;
+  height: 333px;
+  left: 60%;
+  bottom: 10%;
+  background: linear-gradient(90deg, #06b6d4 0%, #a855f7 50%, #ec4899 100%);
+  border-radius: 9999px;
+  filter: blur(64px);
+  opacity: 0.3;
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  background-color: #000000;
+  border-top: 1px solid rgba(6, 182, 212, 0.2);
+  padding: 60px 0 0;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 60px;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer-logo-img {
+  width: 80px;
+  height: 80px;
+}
+.footer-logo-text {
+  font-size: 30px;
+  font-weight: 400;
+  background: linear-gradient(90deg, #22d3ee 0%, #c084fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+}
+.privacy-link {
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(6, 182, 212, 0.2);
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.footer-bottom p {
+  font-size: 17px;
+  color: var(--color-text-muted);
+}
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .footer-bottom {
+    text-align: center;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-container">
+    <a href="#" class="logo">
+      <img src="images/392030733ed46b336c8097be2705d5e82fcfadda.png" alt="HobbyHub Logo" class="logo-img">
+      <span class="logo-text">HobbyHub</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#features1">Возможности</a></li>
+        <li><a href="#how-it-works">Как работает</a></li>
+        <li><a href="#testimonials">Отзывы</a></li>
+      </ul>
+    </nav>
+    <a href="#cta" class="btn header-btn">Скачать</a>
+  </div>
+</header>
+<section id="hero">
+  <div class="hero-bg-elements">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-blur-1"></div>
+    <div class="hero-blur-2"></div>
+    <div class="hero-blur-3"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-tag">Новый способ открыть город</div>
+        <h1 class="hero-title">Открой самые<br><span class="gradient-text">необычные<br>места</span> Москвы</h1>
+        <p class="hero-subtitle">Приложение, которое найдет самые крутые места по твоим интересам с помощью ИИ</p>
+        <div class="hero-buttons">
+          <a href="#" class="store-button">
+            <img src="images/2031_324.svg" alt="App Store Icon">
+            <div>
+              <span class="store-button-label">Загрузить в</span>
+              <span class="store-button-name">App Store</span>
+            </div>
+          </a>
+          <a href="#" class="store-button">
+            <img src="images/2031_329.svg" alt="Google Play Icon">
+            <div>
+              <span class="store-button-label">Доступно в</span>
+              <span class="store-button-name">Google Play</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="images/fa0246870a344d28e1117df1738bc392e3b9be50.png" alt="App screenshot on a phone" class="hero-image">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features1">
+  <div class="features1-bg"></div>
+  <div class="container">
+    <div class="feature-row">
+      <div class="feature-card-1 glass-card">
+        <div class="feature-icon-wrapper red">
+          <img src="images/2031_67.svg" alt="Icon">
+        </div>
+        <h2>В Москве тысячи мест, но<br>ты ходишь в одни и те же?</h2>
+        <p>Наше ИИ-приложение откроет для тебя сотни скрытых локаций, о которых знают только избранные</p>
+        <div class="feature-checklist">
+          <div class="icon-list-item">
+            <div class="icon-wrapper red-outline"><img src="images/2031_73.svg" alt="Check Icon"></div>
+            <p>Смотришь разные места в афишах, но тебе ничего не нравится?</p>
+          </div>
+          <div class="icon-list-item">
+            <div class="icon-wrapper red-outline"><img src="images/2031_78.svg" alt="Check Icon"></div>
+            <p>Кажется, что уже посетил всё интересное?</p>
+          </div>
+          <div class="icon-list-item">
+            <div class="icon-wrapper red-outline"><img src="images/2031_83.svg" alt="Check Icon"></div>
+            <p>Не знаешь куда пойти с друзьями на выходных?</p>
+          </div>
+        </div>
+        <div class="feature-solution">
+          <img src="images/2031_87.svg" alt="Solution Icon">
+          <span>Мы нашли решение...</span>
+        </div>
+      </div>
+      <div class="feature-image-1">
+        <img src="images/4819abdc09d78fca0d0f7333bed3bc6af368babe.png" alt="Moscow Cityscape">
+      </div>
+    </div>
+    <div class="feature-row reverse">
+      <div class="feature-card-2 glass-card">
+        <div class="feature-icon-wrapper blue">
+          <img src="images/2031_104.svg" alt="Icon">
+        </div>
+        <h2>Лучшие места по твоим<br>интересам в одном<br>приложении</h2>
+        <p>Особый алгоритм искусственного интеллекта изучает твои предпочтения и предлагает именно те места, которые подойдут именно тебе (сердечко)</p>
+        <div class="feature-checklist">
+          <div class="icon-list-item">
+            <div class="icon-wrapper blue-outline"><img src="images/2031_110.svg" alt="Check Icon"></div>
+            <p>Умные алгоритмы подбора</p>
+          </div>
+          <div class="icon-list-item">
+            <div class="icon-wrapper blue-outline"><img src="images/2031_115.svg" alt="Check Icon"></div>
+            <p>Фильтры по категориям</p>
+          </div>
+          <div class="icon-list-item">
+            <div class="icon-wrapper blue-outline"><img src="images/2031_120.svg" alt="Check Icon"></div>
+            <p>Актуальная информация</p>
+          </div>
+        </div>
+      </div>
+      <div class="feature-image-2">
+        <img src="images/560ae698bf64d7dffc9111a4c566e469b9e45339.png" alt="App Personalization Screen">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="how-it-works">
+  <div class="container">
+    <div class="how-it-works-header">
+      <h2>Как это работает?</h2>
+      <p>Всего три простых шага отделяют тебя от новых открытий</p>
+    </div>
+    <div class="how-it-works-grid">
+      <div class="step-card glass-card">
+        <div class="step-icon-wrapper cyan">
+          <img src="images/2031_133.svg" alt="Install Icon">
+        </div>
+        <h3>Пройди диагностику</h3>
+        <p>Узнаем что тебе интересно, чтобы показать только нужные места</p>
+      </div>
+      <div class="step-card glass-card">
+        <div class="step-icon-wrapper purple">
+          <img src="images/2031_140.svg" alt="Search Icon">
+        </div>
+        <h3>Свайпай!</h3>
+        <p>Нравится - свайп вправо, нет - влево, ничего лишнего! А мы запомним:)</p>
+      </div>
+      <div class="step-card glass-card">
+        <div class="step-icon-wrapper pink">
+          <img src="images/2031_147.svg" alt="Goal Icon">
+        </div>
+        <h3>Открывай новые места</h3>
+        <p>Найдешь те события и локации, о которых ты не слышал и они подойдут именно тебе</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="features2">
+  <div class="features2-bg"></div>
+  <div class="container">
+    <div class="feature-row">
+      <div class="feature-card-3 glass-card">
+        <div class="feature-icon-wrapper blue">
+          <img src="images/2031_155.svg" alt="Icon">
+        </div>
+        <h2>Почему выбирают нас<br><span style="font-size: 20px; font-weight: 400;">Вы не найдете этого на картах</span></h2>
+        <div class="feature-checklist">
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_160.svg" alt=""></div><p>Скрытые локации</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_165.svg" alt=""></div><p>Умные рекомендации</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_170.svg" alt=""></div><p>Подарки</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_175.svg" alt=""></div><p>Персональные скидки</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_180.svg" alt=""></div><p>Удобная навигация</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_185.svg" alt=""></div><p>Промокоды</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline"><img src="images/2031_190.svg" alt=""></div><p>Закрытые вечеринки</p></div>
+        </div>
+      </div>
+      <div class="feature-image-3">
+        <img src="images/e2dfcb8768b0dede6c5ad777f791d56e2dbdfbfb.png" alt="People having fun at a party">
+      </div>
+    </div>
+    <div class="feature-card-4 glass-card">
+      <div class="feature-card-4-content">
+        <div class="feature-icon-wrapper blue">
+          <img src="images/2031_202.svg" alt="AI Icon">
+        </div>
+        <h2>AI Алгоритмы Нового Поколения</h2>
+        <p>Наши алгоритмы анализируют твои предпочтения и интересы, чтобы предложить лучшие места</p>
+        <div class="feature-checklist">
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline large"><img src="images/2031_208.svg" alt=""></div><p>Машинное обучение для персонализации</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline large"><img src="images/2031_213.svg" alt=""></div><p>Анализ предпочтений пользователей</p></div>
+          <div class="icon-list-item"><div class="icon-wrapper blue-outline large"><img src="images/2031_218.svg" alt=""></div><p>Прогнозирование интересов</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="testimonials">
+  <div class="testimonials-bg"></div>
+  <div class="container">
+    <div class="how-it-works-header">
+      <h2>Отзывы</h2>
+      <p>Что говорят пользователи о нашем приложении</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card glass-card">
+        <h4>Максим</h4>
+        <!--merged image-->
+        <div class="stars">
+          <img src="images/2031_229.svg" alt="Star">
+          <img src="images/2031_231.svg" alt="Star">
+          <img src="images/2031_233.svg" alt="Star">
+          <img src="images/2031_235.svg" alt="Star">
+          <img src="images/2031_237.svg" alt="Star">
+        </div>
+        <p>«Вечный вопрос «Куда сходить?» решается за пару минут. Просто свайпаешь — и приложение само предлагает варианты, которые нравятся. В прошлые выходные попал на мини-концерт в баре. Спасибо за новые эмоции!»</p>
+      </div>
+      <div class="testimonial-card glass-card">
+        <h4>Алина</h4>
+        <!--merged image-->
+        <div class="stars">
+          <img src="images/2031_247.svg" alt="Star">
+          <img src="images/2031_249.svg" alt="Star">
+          <img src="images/2031_251.svg" alt="Star">
+          <img src="images/2031_253.svg" alt="Star">
+          <img src="images/2031_255.svg" alt="Star">
+        </div>
+        <p>«За три года в Москве мне казалось, что я знаю каждый уголок, но это приложение доказало, что это не так. Оно угадало мою любовь к тихим кофейням с винтажным интерьером и показал три потрясающих места, о которых я даже не слышала. Это как иметь лучшую подругу, которая водит тебя только по секретным местам!</p>
+      </div>
+      <div class="testimonial-card glass-card">
+        <h4>Дмитрий</h4>
+        <!--merged image-->
+        <div class="stars">
+          <img src="images/2031_265.svg" alt="Star">
+          <img src="images/2031_267.svg" alt="Star">
+          <img src="images/2031_269.svg" alt="Star">
+          <img src="images/2031_271.svg" alt="Star">
+          <img src="images/2031_273.svg" alt="Star">
+        </div>
+        <p>«Искал оригинальный подарок для девушки. Приложение предложило мастер-класс по созданию духов, я даже не знал что такое бывает) Все прошло идеально, алгоритм действительно понимает, что тебе понравится.»</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="cta">
+  <div class="hero-bg-elements">
+    <div class="cta-blur-1"></div>
+    <div class="cta-blur-2"></div>
+    <div class="cta-blur-3"></div>
+    <div class="cta-blur-4"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">ОСТАЛОСЬ<br><span class="gradient-text">СКАЧАТЬ!</span></h1>
+        <p class="hero-subtitle">Присоединяйся к тысячам москвичей, которые уже открыли для себя Москву заново</p>
+        <div class="hero-buttons">
+          <a href="#" class="store-button">
+            <img src="images/2031_291.svg" alt="App Store Icon">
+            <div>
+              <span class="store-button-label">Загрузить в</span>
+              <span class="store-button-name">App Store</span>
+            </div>
+          </a>
+          <a href="#" class="store-button">
+            <img src="images/2031_296.svg" alt="Google Play Icon">
+            <div>
+              <span class="store-button-label">Доступно в</span>
+              <span class="store-button-name">Google Play</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="images/fa0246870a344d28e1117df1738bc392e3b9be50.png" alt="App screenshot on a phone" class="hero-image">
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-logo">
+      <img src="images/392030733ed46b336c8097be2705d5e82fcfadda.png" alt="HobbyHub Logo" class="footer-logo-img">
+      <span class="footer-logo-text">HobbyHub</span>
+    </div>
+    <a href="#" class="privacy-link">Политика конфиденциальности</a>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2025 HobbyHub. Все права защищены.</p>
+  </div>
+</footer>
+</body>
+</html>
